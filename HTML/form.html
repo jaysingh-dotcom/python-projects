@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<style>
+        p{
+            color:limegreen;
+            
+        }
+
+</style>
+<body>
+    <form action="">
+    
+    <fieldset> 
+           <legend><h1 style="color:blue">Personal details</h1></legend>
+     <p>
+        first name:<input type="text" name="fname">
+    </p>
+    <p>
+       last name:<input type="text" name="lname">
+    </p>
+    <p>
+        father name:<input type="text" name="frname">
+    </p>
+    <p>
+        mother name:<input type="text" name="mname">
+    </p>
+    Gender
+    <p>
+       male: <input type="radio" name="gender" id="male">
+       female: <input type="radio" name="gender" id="female">
+    </p>
+    </fieldset>
+    <fieldset>
+    <legend><h2 style="color:blue;">Educational Details</h2></legend>
+    <p>
+        school name:<input type="text" name="schlname">
+    </p>
+    <p>
+        college name:<input type="text" name="clname">
+    </p>
+    <p>
+        <label for="subjects">Choose a subjects:</label>
+
+<select name="subjects" id="subjects">
+  <option value="pcm">pcm</option>
+  <option value="pcb">pcb</option>
+  <option value="commerce">commerce</option>
+  <option value="Arts">Arts</option>
+</select>
+    </p>
+    </fieldset>
+    <h3 style= "color:blue">
+    <p>
+     address: <textarea name="address" id="address" cols="50" rows="5">
+    </textarea>
+    </p>
+    </h3>
+</form>
+    
+</body>
+</html>

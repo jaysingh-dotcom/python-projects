@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form>
+    <!-- Common Fields -->
+    <label>Name:</label>
+    <input type="text" required><br><br>
+
+    <label>Email:</label>
+    <input type="email" required><br><br>
+
+    <!-- Dropdown -->
+    <label>Account Type:</label>
+    <select id="type" onchange="changeForm()" required>
+        <option value="">--Select--</option>
+        <option value="student">Student</option>
+        <option value="employee">Employee</option>
+    </select>
+
+    <br><br>
+
+    <!-- Student Fields -->
+    <div id="student" class="hidden">
+        <h4>Student Details</h4>
+        <label>College Name:</label>
+        <input type="text"><br><br>
+
+        <label>Course:</label>
+        <input type="text">
+    </div>
+
+    <!-- Employee Fields -->
+    <div id="employee" class="hidden">
+        <h4>Employee Details</h4>
+        <label>Company:</label>
+        <input type="text"><br><br>
+
+        <label>Experience (Years):</label>
+        <input type="number">
+    </div>
+
+    <br>
+    <button type="submit">Register</button>
+</form>
+
+<script>
+function changeForm() {
+    let type = document.getElementById("type").value;
+
+    document.getElementById("student").classList.add("hidden");
+    document.getElementById("employee").classList.add("hidden");
+
+    if (type === "student") {
+        document.getElementById("student").classList.remove("hidden");
+    } 
+    else if (type === "employee") {
+        document.getElementById("employee").classList.remove("hidden");
+    }
+}
+</script>
+
+</body>
+</html>
